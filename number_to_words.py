@@ -96,7 +96,7 @@ def get_integer_input(prompt: str = "Enter a number: ") -> int:
 def main() -> None:
     """Run the command-line application."""
     number = get_integer_input()
-    print(f"\n{number} in words:")
+    print(f"\n{number:,} in words:")
     print(number_to_words(number))
 
 
